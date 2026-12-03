@@ -40,6 +40,16 @@ I used separate React components for the pages and shared parts such as the navi
 - Vite to run and build the site.
 - GitHub Pages for hosting.
 
+
+## Installation
+
+Install the project dependencies:
+
+Installation – npm install
+Run locally – npm run dev
+Production build – npm run build
+
+
 ## View the website 
 
 https://rohiths999.github.io/Rohith-Portfolio/
