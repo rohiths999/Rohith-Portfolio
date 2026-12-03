@@ -1,16 +1,45 @@
-# React + Vite
+# Rohith Sunil — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my design portfolio, built with React and Vite. It brings together my projects, photography, videos and blog writing.
 
-Currently, two official plugins are available:
+## What I wanted to make
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I wanted visitors to be able to:
 
-## React Compiler
+- Learn about me and see selected projects.
+- Browse my work, photography, videography and blog.
+- View the site on a phone as well as a computer.
+- Move between pages using the navigation: **Home, Work, About, Visuals, Blog**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## Pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Home** — an introduction and selected projects.
+- **Work** — project tiles and project detail pages.
+- **About** — my background, experience, education and tools.
+- **Visuals** — photography and videography.
+- **Blog** — articles and project reflections.
+
+Project and article pages have their own routes. The main routes include `/work`, `/about`, `/visuals`, and `/blog`.
+
+## How I organised the code
+
+I used separate React components for the pages and shared parts such as the navigation and footer. Each page has its own CSS, which makes the layout and styles easier to find and update.
+
+- `src/App.jsx` contains the page routes.
+- `src/components/` contains shared interface components.
+- `src/pages/` contains the main pages.
+- `public/assets/` contains images, videos and icons.
+- `scripts/publish-ghpages.js` contains the manual publishing script.
+
+## Tools I used
+
+- React and JavaScript for the pages and interactive features.
+- React Router for navigation between pages.
+- CSS for styling and responsive layouts.
+- Vite to run and build the site.
+- GitHub Pages for hosting.
+
+## View the website 
+
+https://rohiths999.github.io/Rohith-Portfolio/
